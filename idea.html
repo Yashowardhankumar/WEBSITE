@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="IDEA — thoughts, principles and mindset by Yashowardhan Kumar."
+    >
+
+    <title>IDEA | Yashowardhan Kumar</title>
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+        /* =========================================
+   ANIMATED CODING BACKGROUND
+   ========================================= */
+
+.code-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.28;
+}
+
+.code-background span {
+    position: absolute;
+    display: block;
+
+    color: #57e6ff;
+
+    font-family:
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 8px rgba(87, 230, 255, 0.55),
+        0 0 20px rgba(87, 230, 255, 0.20);
+
+    opacity: 0;
+
+    animation:
+        codeFloat linear infinite;
+}
+
+
+/* Different positions */
+
+.code-background span:nth-child(1) {
+    left: 5%;
+    animation-duration: 18s;
+    animation-delay: 0s;
+}
+
+.code-background span:nth-child(2) {
+    left: 18%;
+    animation-duration: 23s;
+    animation-delay: 4s;
+}
+
+.code-background span:nth-child(3) {
+    left: 32%;
+    animation-duration: 20s;
+    animation-delay: 8s;
+}
+
+.code-background span:nth-child(4) {
+    left: 48%;
+    animation-duration: 25s;
+    animation-delay: 2s;
+}
+
+.code-background span:nth-child(5) {
+    left: 63%;
+    animation-duration: 19s;
+    animation-delay: 6s;
+}
+
+.code-background span:nth-child(6) {
+    left: 78%;
+    animation-duration: 22s;
+    animation-delay: 10s;
+}
+
+.code-background span:nth-child(7) {
+    left: 90%;
+    animation-duration: 17s;
+    animation-delay: 3s;
+}
+
+.code-background span:nth-child(8) {
+    left: 12%;
+    animation-duration: 26s;
+    animation-delay: 12s;
+}
+
+.code-background span:nth-child(9) {
+    left: 42%;
+    animation-duration: 21s;
+    animation-delay: 5s;
+}
+
+.code-background span:nth-child(10) {
+    left: 72%;
+    animation-duration: 24s;
+    animation-delay: 9s;
+}
+
+.code-background span:nth-child(11) {
+    left: 25%;
+    animation-duration: 19s;
+    animation-delay: 14s;
+}
+
+.code-background span:nth-child(12) {
+    left: 55%;
+    animation-duration: 23s;
+    animation-delay: 7s;
+}
+
+.code-background span:nth-child(13) {
+    left: 84%;
+    animation-duration: 27s;
+    animation-delay: 1s;
+}
+
+.code-background span:nth-child(14) {
+    left: 37%;
+    animation-duration: 20s;
+    animation-delay: 11s;
+}
+
+.code-background span:nth-child(15) {
+    left: 67%;
+    animation-duration: 22s;
+    animation-delay: 15s;
+}
+
+.code-background span:nth-child(16) {
+    left: 3%;
+    animation-duration: 25s;
+    animation-delay: 17s;
+}
+
+
+/* Floating + fading animation */
+
+@keyframes codeFloat {
+
+    0% {
+        transform:
+            translateY(110vh)
+            translateX(0)
+            rotate(-2deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    45% {
+        transform:
+            translateY(50vh)
+            translateX(35px)
+            rotate(1deg);
+
+        opacity: 0.5;
+    }
+
+    75% {
+        opacity: 0.25;
+    }
+
+    100% {
+        transform:
+            translateY(-15vh)
+            translateX(-25px)
+            rotate(-1deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .code-background {
+        opacity: 0.20;
+    }
+
+    .code-background span {
+        font-size: 11px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .code-background span {
+        animation: none;
+        opacity: 0.12;
+    }
+}
+
+        :root {
+            --bg: #05070d;
+            --surface: rgba(14, 19, 32, 0.72);
+            --surface-light: rgba(255,255,255,0.035);
+
+            --text: #f5f7ff;
+            --muted: #9ca8bd;
+
+            --line: rgba(255,255,255,0.09);
+
+            --cyan: #57e6ff;
+            --violet: #9b7cff;
+            --pink: #ff67c7;
+            --green: #69f0ae;
+
+            --shadow: 0 30px 90px rgba(0,0,0,0.38);
+        }
+
+        [data-theme="light"] {
+            --bg: #f4f7fc;
+            --surface: rgba(255,255,255,0.82);
+            --surface-light: rgba(10,20,40,0.035);
+
+            --text: #111624;
+            --muted: #5d687b;
+
+            --line: rgba(15,25,45,0.11);
+
+            --shadow: 0 30px 80px rgba(30,45,80,0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow-x: hidden;
+
+            color: var(--text);
+            font-family: Inter, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at 10% 10%,
+                    rgba(87,230,255,0.10),
+                    transparent 28%
+                ),
+                radial-gradient(
+                    circle at 90% 15%,
+                    rgba(155,124,255,0.12),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 50% 90%,
+                    rgba(255,103,199,0.07),
+                    transparent 30%
+                ),
+                var(--bg);
+
+            transition: background .4s ease, color .4s ease;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+
+            pointer-events: none;
+            z-index: -2;
+
+            opacity: .22;
+
+            background-image:
+                linear-gradient(
+                    rgba(255,255,255,.025) 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,.025) 1px,
+                    transparent 1px
+                );
+
+            background-size: 60px 60px;
+
+            mask-image:
+                radial-gradient(
+                    circle at center,
+                    black,
+                    transparent 85%
+                );
+        }
+
+        body::after {
+            content: "";
+
+            position: fixed;
+
+            width: 420px;
+            height: 420px;
+
+            right: -210px;
+            top: 35%;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(87,230,255,.12);
+
+            box-shadow:
+                0 0 100px rgba(87,230,255,.06),
+                inset 0 0 80px rgba(155,124,255,.05);
+
+            pointer-events: none;
+            z-index: -1;
+
+            animation: orbit 14s ease-in-out infinite;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1180px, calc(100% - 40px));
+            margin: auto;
+        }
+
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        .nav-wrap {
+            position: fixed;
+
+            top: 16px;
+            left: 0;
+
+            width: 100%;
+
+            padding: 0 20px;
+
+            z-index: 1000;
+        }
+
+        nav {
+            width: min(1180px, 100%);
+            height: 68px;
+
+            margin: auto;
+
+            padding: 0 12px 0 20px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            border: 1px solid var(--line);
+            border-radius: 20px;
+
+            background: rgba(7,10,18,.68);
+
+            backdrop-filter: blur(20px);
+
+            box-shadow:
+                0 12px 50px rgba(0,0,0,.18);
+        }
+
+        [data-theme="light"] nav {
+            background: rgba(255,255,255,.76);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+
+            gap: 11px;
+
+            font-family: "Space Grotesk", sans-serif;
+
+            font-weight: 700;
+        }
+
+        .brand-mark {
+            width: 36px;
+            height: 36px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 11px;
+
+            color: #061018;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--cyan),
+                    var(--violet)
+                );
+
+            box-shadow:
+                0 0 25px rgba(87,230,255,.25);
+
+            font-weight: 800;
+        }
+
+        .links {
+            display: flex;
+            align-items: center;
+
+            gap: 4px;
+        }
+
+        .links a,
+        .theme-btn {
+            padding: 10px 13px;
+
+            border: 1px solid transparent;
+            border-radius: 12px;
+
+            color: var(--muted);
+
+            background: transparent;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        .links a:hover,
+        .links a.active,
+        .theme-btn:hover {
+            color: var(--text);
+
+            border-color:
+                rgba(87,230,255,.25);
+
+            background:
+                rgba(87,230,255,.06);
+
+            box-shadow:
+                0 0 20px rgba(87,230,255,.10);
+        }
+
+        .theme-btn {
+            width: 44px;
+            height: 44px;
+
+            padding: 0;
+
+            font-size: 18px;
+        }
+
+        .menu-btn {
+            display: none;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 88vh;
+
+            display: grid;
+            align-items: center;
+
+            padding: 160px 0 90px;
+
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 950px;
+        }
+
+        .kicker {
+            color: var(--cyan);
+
+            font-size: 18px;
+
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-family: "Space Grotesk", sans-serif;
+
+            font-size:
+                clamp(65px, 13vw, 150px);
+
+            line-height: .85;
+
+            letter-spacing: -7px;
+        }
+
+        .gradient {
+            background:
+                linear-gradient(
+                    100deg,
+                    var(--cyan),
+                    var(--violet) 50%,
+                    var(--pink)
+                );
+
+            background-size: 180% auto;
+
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            color: transparent;
+
+            animation:
+                gradientFlow 5s ease infinite;
+        }
+
+        .hero-subtitle {
+            margin-top: 34px;
+
+            max-width: 760px;
+
+            color: var(--muted);
+
+            font-size:
+                clamp(17px, 2vw, 20px);
+
+            line-height: 1.85;
+        }
+
+        .hero-line {
+            width: 110px;
+            height: 2px;
+
+            margin-top: 35px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    var(--cyan),
+                    var(--violet),
+                    transparent
+                );
+
+            box-shadow:
+                0 0 20px rgba(87,230,255,.35);
+        }
+
+        .hero-note {
+            margin-top: 22px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+
+            letter-spacing: 1px;
+        }
+
+
+        /* =========================
+           QUOTES
+        ========================= */
+
+        .quotes-section {
+            padding: 90px 0;
+        }
+
+        .section-header {
+            margin-bottom: 45px;
+        }
+
+        .section-header h2 {
+            font-family: "Space Grotesk", sans-serif;
+
+            font-size:
+                clamp(38px, 5vw, 58px);
+
+            letter-spacing: -2px;
+        }
+
+        .section-header p {
+            margin-top: 12px;
+
+            max-width: 720px;
+
+            color: var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+        .quotes-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+
+            gap: 22px;
+        }
+
+        .quote-card {
+            position: relative;
+
+            min-height: 300px;
+
+            padding: 32px;
+
+            display: flex;
+            flex-direction: column;
+
+            justify-content: space-between;
+
+            overflow: hidden;
+
+            border:
+                1px solid var(--line);
+
+            border-radius: 25px;
+
+            background:
+                var(--surface);
+
+            backdrop-filter:
+                blur(20px);
+
+            box-shadow:
+                var(--shadow);
+
+            transition:
+                transform .4s ease,
+                border-color .4s ease,
+                box-shadow .4s ease;
+        }
+
+        .quote-card::before {
+            content: "";
+
+            position: absolute;
+
+            width: 220px;
+            height: 220px;
+
+            right: -130px;
+            top: -130px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(87,230,255,.11);
+
+            filter: blur(30px);
+
+            transition: .5s ease;
+        }
+
+        .quote-card:hover {
+            transform:
+                translateY(-9px);
+
+            border-color:
+                rgba(87,230,255,.28);
+
+            box-shadow:
+                0 30px 90px rgba(0,0,0,.30),
+                0 0 45px rgba(87,230,255,.07);
+        }
+
+        .quote-card:hover::before {
+            transform: scale(1.35);
+        }
+
+        .quote-number {
+            position: relative;
+            z-index: 1;
+
+            color: var(--cyan);
+
+            font-family:
+                "Space Grotesk", sans-serif;
+
+            font-size: 20px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+        }
+
+        .quote-mark {
+            position: absolute;
+
+            right: 27px;
+            top: 20px;
+
+            color:
+                rgba(87,230,255,.09);
+
+            font-family:
+                Georgia, serif;
+
+            font-size: 100px;
+
+            line-height: 1;
+        }
+
+        .quote-text {
+            position: relative;
+            z-index: 1;
+
+            margin-top: 35px;
+
+            max-width: 650px;
+
+            font-family:
+                "Space Grotesk", sans-serif;
+
+            font-size:
+                clamp(20px, 2.5vw, 26px);
+
+            line-height: 1.48;
+
+            letter-spacing: -.4px;
+        }
+
+        .quote-theme {
+            position: relative;
+            z-index: 1;
+
+            margin-top: 28px;
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =========================
+           BONUS QUOTE
+        ========================= */
+
+        .bonus {
+            margin-top: 22px;
+
+            padding: 55px;
+
+            text-align: center;
+
+            border:
+                1px solid rgba(155,124,255,.22);
+
+            border-radius: 28px;
+
+            background:
+                radial-gradient(
+                    circle at 50% 0%,
+                    rgba(155,124,255,.13),
+                    transparent 48%
+                ),
+                var(--surface);
+
+            box-shadow: var(--shadow);
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .bonus::before {
+            content: "";
+
+            position: absolute;
+
+            inset: 1px;
+
+            border-radius: inherit;
+
+            border:
+                1px solid
+                rgba(255,255,255,.025);
+
+            pointer-events: none;
+        }
+
+        .bonus-label {
+            color: var(--violet);
+
+            font-size: 11px;
+
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+        }
+
+        .bonus p {
+            max-width: 900px;
+
+            margin: 24px auto 0;
+
+            font-family:
+                "Space Grotesk", sans-serif;
+
+            font-size:
+                clamp(23px, 3.2vw, 37px);
+
+            line-height: 1.4;
+
+            letter-spacing: -.8px;
+        }
+
+
+        /* =========================
+           CLOSING
+        ========================= */
+
+        .closing-section {
+            padding: 150px 0 170px;
+        }
+
+        .closing {
+            max-width: 900px;
+
+            margin: auto;
+
+            text-align: center;
+        }
+
+        .closing-small {
+            color: var(--muted);
+
+            font-size: 16px;
+
+            line-height: 2;
+
+            letter-spacing: .2px;
+        }
+
+        .closing-small span {
+            color: var(--text);
+        }
+
+        .signature {
+            margin-top: 32px;
+
+            font-family:
+                "Space Grotesk", sans-serif;
+
+            font-size: 20px;
+
+            font-weight: 600;
+        }
+
+        .signature::before {
+            content: "— ";
+
+            color: var(--cyan);
+        }
+
+        .final-message {
+            margin-top: 85px;
+
+            font-family:
+                "Space Grotesk", sans-serif;
+
+            font-size:
+                clamp(27px, 5vw, 55px);
+
+            font-weight: 700;
+
+            letter-spacing:
+                -2px;
+
+            line-height: 1.1;
+
+            text-transform: uppercase;
+
+            color: var(--text);
+
+            text-shadow:
+                0 0 30px
+                rgba(87,230,255,.08);
+
+            transition: .4s ease;
+        }
+
+        .final-message:hover {
+            color: var(--cyan);
+
+            text-shadow:
+                0 0 30px
+                rgba(87,230,255,.25),
+                0 0 70px
+                rgba(155,124,255,.15);
+        }
+
+        .final-line {
+            width: 70px;
+            height: 1px;
+
+            margin: 30px auto 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    var(--cyan),
+                    transparent
+                );
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 35px 0;
+
+            border-top:
+                1px solid var(--line);
+
+            color: var(--muted);
+        }
+
+        .footer-inner {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 17px;
+        }
+
+        .footer-links a {
+            transition: .25s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cyan);
+        }
+
+
+        /* =========================
+           REVEAL ANIMATION
+        ========================= */
+
+        .reveal {
+            opacity: 0;
+
+            transform:
+                translateY(35px);
+
+            transition:
+                opacity .8s ease,
+                transform .8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+
+            transform:
+                translateY(0);
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes gradientFlow {
+
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        @keyframes orbit {
+
+            0%, 100% {
+                transform:
+                    translate(0,0)
+                    rotate(0deg);
+            }
+
+            50% {
+                transform:
+                    translate(-40px,25px)
+                    rotate(180deg);
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .quotes-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .quote-card {
+                min-height: 270px;
+            }
+        }
+
+        @media (max-width: 720px) {
+
+            .container {
+                width:
+                    min(100% - 28px, 620px);
+            }
+
+            .nav-wrap {
+                top: 9px;
+
+                padding:
+                    0 10px;
+            }
+
+            nav {
+                height: 62px;
+
+                padding:
+                    0 10px 0 14px;
+            }
+
+            .brand span:last-child {
+                font-size: 14px;
+            }
+
+            .menu-btn {
+                display: grid;
+
+                place-items: center;
+
+                width: 43px;
+                height: 43px;
+
+                border:
+                    1px solid var(--line);
+
+                border-radius: 12px;
+
+                background: transparent;
+
+                color: var(--text);
+
+                cursor: pointer;
+            }
+
+            .links {
+                position: absolute;
+
+                top: 72px;
+
+                left: 10px;
+                right: 10px;
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                padding: 10px;
+
+                border:
+                    1px solid var(--line);
+
+                border-radius: 18px;
+
+                background:
+                    rgba(7,10,18,.96);
+
+                backdrop-filter:
+                    blur(20px);
+            }
+
+            [data-theme="light"] .links {
+                background:
+                    rgba(255,255,255,.96);
+            }
+
+            .links.open {
+                display: flex;
+            }
+
+            .links a,
+            .theme-btn {
+                width: 100%;
+
+                text-align: center;
+            }
+
+            .hero {
+                min-height: auto;
+
+                padding:
+                    135px 0 80px;
+            }
+
+            h1 {
+                font-size:
+                    clamp(58px, 18vw, 100px);
+
+                letter-spacing:
+                    -5px;
+            }
+
+            .hero-subtitle {
+                font-size: 17px;
+            }
+
+            .quotes-section {
+                padding: 70px 0;
+            }
+
+            .quote-card {
+                padding: 25px;
+
+                border-radius: 21px;
+            }
+
+            .quote-text {
+                font-size: 21px;
+            }
+
+            .bonus {
+                padding: 38px 24px;
+
+                border-radius: 22px;
+            }
+
+            .closing-section {
+                padding:
+                    110px 0 130px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 430px) {
+
+            .container {
+                width:
+                    calc(100% - 22px);
+            }
+
+            .brand-mark {
+                width: 33px;
+                height: 33px;
+            }
+
+            .brand span:last-child {
+                font-size: 13px;
+            }
+
+            h1 {
+                font-size:
+                    62px;
+
+                letter-spacing:
+                    -4px;
+            }
+
+            .quote-card {
+                min-height: 290px;
+            }
+
+            .final-message {
+                font-size:
+                    29px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+
+                animation-iteration-count:
+                    1 !important;
+
+                scroll-behavior:
+                    auto !important;
+
+                transition-duration:
+                    .01ms !important;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+  <!-- Animated Coding Background -->
+  <div class="code-background" aria-hidden="true">
+    <span>&lt;html&gt;</span>
+    <span>def create():</span>
+    <span>import python</span>
+    <span>const future = "build";</span>
+    <span>while(learning)</span>
+    <span>print("Hello World")</span>
+    <span>&lt;/&gt;</span>
+    <span>01010101</span>
+    <span>function code()</span>
+    <span>return True</span>
+    <span>if success:</span>
+    <span>console.log()</span>
+    <span>Python 3.13</span>
+    <span>git commit</span>
+    <span>AI.initialize()</span>
+    <span>class Developer:</span>
+  </div>
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
+
+    <div class="nav-wrap">
+
+        <nav>
+
+            <a
+                href="index.html"
+                class="brand"
+            >
+
+                <span class="brand-mark">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Yashowardhan Kumar
+                </span>
+
+            </a>
+
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div
+                class="links"
+                id="navLinks"
+            >
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="projects.html">
+                    Projects
+                </a>
+
+                <a href="achievements.html">
+                    Achievements
+                </a>
+
+                <a href="books.html">
+                    Books
+                </a>
+
+                <a
+                    href="idea.html"
+                    class="active"
+                >
+                    IDEA
+                </a>
+
+                <button
+                    class="theme-btn"
+                    id="themeBtn"
+                    aria-label="Toggle dark and light mode"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================= -->
+
+        <section class="hero">
+
+            <div class="container">
+
+                <div class="hero-content reveal">
+
+                    <div class="kicker">
+                        Thoughts • Principles • Perspective
+                    </div>
+
+                    <h1>
+                        <span class="gradient">
+                            IDEA
+                        </span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Thoughts that shape the journey.
+                        Ideas that challenge the way we think,
+                        learn, build and become.
+                    </p>
+
+                    <div class="hero-line"></div>
+
+                    <p class="hero-note">
+                        Some ideas are meant to be read.
+                        Others are meant to be lived.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             QUOTES
+        ========================= -->
+
+        <section class="quotes-section">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <div class="kicker">
+                        Perspective
+                    </div>
+
+                    <h2>
+                        Things worth remembering.
+                    </h2>
+
+                    <p>
+                        Not every lesson arrives as a textbook chapter.
+                        Some are discovered through failure, patience,
+                        discipline, curiosity and the decision to keep going.
+                    </p>
+
+                </div>
+
+
+                <div class="quotes-grid">
+
+
+                    <!-- 01 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                01 / GROWTH
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Do not measure your life by how far ahead
+                                you are. Measure it by how much you have
+                                grown from where you began.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Becoming
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                02 / DISCIPLINE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Discipline is choosing the future you want
+                                over the comfort you have right now.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Discipline
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                03 / FAILURE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Failure does not reduce your potential.
+                                Sometimes it simply reveals the distance
+                                between your current ability and your ambition.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Failure
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                04 / PATIENCE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Great things rarely announce their arrival.
+                                They are built quietly, through days when
+                                nobody notices the work.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Patience
+                        </div>
+
+                    </article>
+
+
+                    <!-- 05 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                05 / KNOWLEDGE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “The more you learn, the more you realize
+                                that intelligence is not knowing everything—
+                                it is having the courage to keep learning.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Learning
+                        </div>
+
+                    </article>
+
+
+                    <!-- 06 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                06 / CONSISTENCY
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Extraordinary results are often ordinary
+                                actions repeated long after others have stopped.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Consistency
+                        </div>
+
+                    </article>
+
+
+                    <!-- 07 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                07 / COURAGE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “You will never feel completely prepared for
+                                the opportunities that can change your life.
+                                Step forward anyway.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Courage
+                        </div>
+
+                    </article>
+
+
+                    <!-- 08 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                08 / AMBITION
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Think beyond what is possible today,
+                                then spend today becoming capable of
+                                what you imagined.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Ambition
+                        </div>
+
+                    </article>
+
+
+                    <!-- 09 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                09 / TIME
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Time does not ask what you intended to
+                                accomplish. It only reveals what you actually did.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Time
+                        </div>
+
+                    </article>
+
+
+                    <!-- 10 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                10 / SELF-BELIEF
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Do not wait for someone else to recognize
+                                your potential. Your responsibility is to
+                                develop it until it becomes impossible to ignore.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Self-belief
+                        </div>
+
+                    </article>
+
+
+                    <!-- 11 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                11 / EXCELLENCE
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Do not chase perfection. Chase understanding,
+                                precision, and the willingness to improve
+                                what you built yesterday.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Excellence
+                        </div>
+
+                    </article>
+
+
+                    <!-- 12 -->
+
+                    <article class="quote-card reveal">
+
+                        <div>
+
+                            <div class="quote-number">
+                                12 / LEGACY
+                            </div>
+
+                            <div class="quote-mark">
+                                “
+                            </div>
+
+                            <p class="quote-text">
+                                “Your greatest achievement may not be what
+                                you accomplish, but the person you had to
+                                become to accomplish it.”
+                            </p>
+
+                        </div>
+
+                        <div class="quote-theme">
+                            Legacy
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- =========================
+                     BONUS
+                ========================= -->
+
+                <div class="bonus reveal">
+
+                    <div class="bonus-label">
+                        One more thought
+                    </div>
+
+                    <p>
+                        “Build when nobody is watching.
+                        Learn when nobody is teaching.
+                        Continue when nobody is encouraging you.
+                        One day, the results will explain everything.”
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CLOSING
+        ========================= -->
+
+        <section class="closing-section">
+
+            <div class="container">
+
+                <div class="closing reveal">
+
+                    <p class="closing-small">
+                        Some things are learned.
+                        <br>
+
+                        Some things are experienced.
+                        <br>
+
+                        And some things are discovered along the way—
+                        <br>
+
+                        <span>
+                            beyond what words can express.
+                        </span>
+                    </p>
+
+
+                    <div class="signature">
+                        Yashowardhan Kumar
+                    </div>
+
+
+                    <div
+                        class="final-message"
+                    >
+                        MILTE HAI EK CHHOTE
+                        <br>
+                        BREAK KE BAAD.
+                    </div>
+                    <p font-size="18px" >
+                        Ye Line Ka Itention Kuch Aur Hai Beta Agar Tum Isse Normal Jaan Raho To Tum Bhut Bade BEVKOOF Ho!. Baki To Samajhdar Ke Liye Isaara Kaafi Hota Hai.
+                    </p>
+
+                    <div class="final-line"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <span>
+                ©
+                <span id="year"></span>
+                Yashowardhan Kumar.
+                Keep discovering.
+            </span>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="projects.html">
+                    Projects
+                </a>
+
+                <a href="achievements.html">
+                    Achievements
+                </a>
+
+                <a href="books.html">
+                    Books
+                </a>
+
+                <a href="idea.html">
+                    IDEA
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script>
+
+        /* =========================
+           MOBILE MENU
+        ========================= */
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        menuBtn.addEventListener(
+            "click",
+            () => {
+
+                navLinks.classList.toggle("open");
+
+                menuBtn.textContent =
+                    navLinks.classList.contains("open")
+                        ? "✕"
+                        : "☰";
+
+            }
+        );
+
+
+        document
+            .querySelectorAll("#navLinks a")
+            .forEach(link => {
+
+                link.addEventListener(
+                    "click",
+                    () => {
+
+                        navLinks.classList.remove(
+                            "open"
+                        );
+
+                        menuBtn.textContent = "☰";
+
+                    }
+                );
+
+            });
+
+
+        /* =========================
+           DARK / LIGHT MODE
+        ========================= */
+
+        const themeBtn =
+            document.getElementById("themeBtn");
+
+
+        const savedTheme =
+            localStorage.getItem(
+                "portfolio-theme"
+            );
+
+
+        if (savedTheme === "light") {
+
+            document.documentElement
+                .dataset.theme = "light";
+
+        }
+
+
+        function updateThemeIcon() {
+
+            themeBtn.textContent =
+                document.documentElement
+                    .dataset.theme === "light"
+                    ? "☀"
+                    : "☾";
+
+        }
+
+
+        updateThemeIcon();
+
+
+        themeBtn.addEventListener(
+            "click",
+            () => {
+
+                const isLight =
+                    document.documentElement
+                        .dataset.theme === "light";
+
+
+                if (isLight) {
+
+                    delete document
+                        .documentElement
+                        .dataset
+                        .theme;
+
+                    localStorage.setItem(
+                        "portfolio-theme",
+                        "dark"
+                    );
+
+                } else {
+
+                    document.documentElement
+                        .dataset.theme = "light";
+                    localStorage.setItem(
+                        "portfolio-theme",
+                        "light"
+                    );
+                }
+                updateThemeIcon();
+            }
+        );
+        /* =========================
+           SCROLL REVEAL
+        ========================= */
+        const observer =
+            new IntersectionObserver(
+                entries => {
+                    entries.forEach(
+                        entry => {
+                            if (
+                                entry.isIntersecting
+                            ) {
+                                entry.target
+                                    .classList
+                                    .add("visible");
+                                observer.unobserve(
+                                    entry.target
+                                );
+                            }
+                        }
+                    );
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+        document
+            .querySelectorAll(".reveal")
+            .forEach(element => {
+                observer.observe(element);
+            });
+        /* =========================
+           FOOTER YEAR
+        ========================= */
+        document.getElementById(
+            "year"
+        ).textContent =
+            new Date().getFullYear();
+    </script>
+</body>
+</html>

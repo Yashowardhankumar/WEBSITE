@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashowardhan Kumar — developer, coder and author. Explore projects, achievements and books.">
+  <title>Yashowardhan Kumar | Developer Portfolio</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    /* =========================================
+   ANIMATED CODING BACKGROUND
+   ========================================= */
+
+.code-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.28;
+}
+
+.code-background span {
+    position: absolute;
+    display: block;
+
+    color: #57e6ff;
+
+    font-family:
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 8px rgba(87, 230, 255, 0.55),
+        0 0 20px rgba(87, 230, 255, 0.20);
+
+    opacity: 0;
+
+    animation:
+        codeFloat linear infinite;
+}
+
+
+/* Different positions */
+
+.code-background span:nth-child(1) {
+    left: 5%;
+    animation-duration: 18s;
+    animation-delay: 0s;
+}
+
+.code-background span:nth-child(2) {
+    left: 18%;
+    animation-duration: 23s;
+    animation-delay: 4s;
+}
+
+.code-background span:nth-child(3) {
+    left: 32%;
+    animation-duration: 20s;
+    animation-delay: 8s;
+}
+
+.code-background span:nth-child(4) {
+    left: 48%;
+    animation-duration: 25s;
+    animation-delay: 2s;
+}
+
+.code-background span:nth-child(5) {
+    left: 63%;
+    animation-duration: 19s;
+    animation-delay: 6s;
+}
+
+.code-background span:nth-child(6) {
+    left: 78%;
+    animation-duration: 22s;
+    animation-delay: 10s;
+}
+
+.code-background span:nth-child(7) {
+    left: 90%;
+    animation-duration: 17s;
+    animation-delay: 3s;
+}
+
+.code-background span:nth-child(8) {
+    left: 12%;
+    animation-duration: 26s;
+    animation-delay: 12s;
+}
+
+.code-background span:nth-child(9) {
+    left: 42%;
+    animation-duration: 21s;
+    animation-delay: 5s;
+}
+
+.code-background span:nth-child(10) {
+    left: 72%;
+    animation-duration: 24s;
+    animation-delay: 9s;
+}
+
+.code-background span:nth-child(11) {
+    left: 25%;
+    animation-duration: 19s;
+    animation-delay: 14s;
+}
+
+.code-background span:nth-child(12) {
+    left: 55%;
+    animation-duration: 23s;
+    animation-delay: 7s;
+}
+
+.code-background span:nth-child(13) {
+    left: 84%;
+    animation-duration: 27s;
+    animation-delay: 1s;
+}
+
+.code-background span:nth-child(14) {
+    left: 37%;
+    animation-duration: 20s;
+    animation-delay: 11s;
+}
+
+.code-background span:nth-child(15) {
+    left: 67%;
+    animation-duration: 22s;
+    animation-delay: 15s;
+}
+
+.code-background span:nth-child(16) {
+    left: 3%;
+    animation-duration: 25s;
+    animation-delay: 17s;
+}
+
+
+/* Floating + fading animation */
+
+@keyframes codeFloat {
+
+    0% {
+        transform:
+            translateY(110vh)
+            translateX(0)
+            rotate(-2deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    45% {
+        transform:
+            translateY(50vh)
+            translateX(35px)
+            rotate(1deg);
+
+        opacity: 0.5;
+    }
+
+    75% {
+        opacity: 0.25;
+    }
+
+    100% {
+        transform:
+            translateY(-15vh)
+            translateX(-25px)
+            rotate(-1deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .code-background {
+        opacity: 0.20;
+    }
+
+    .code-background span {
+        font-size: 11px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .code-background span {
+        animation: none;
+        opacity: 0.12;
+    }
+}
+    :root {
+      --bg: #05070d;
+      --bg-soft: #090d17;
+      --surface: rgba(15, 20, 34, .68);
+      --surface-solid: #0d1320;
+      --text: #f5f7ff;
+      --muted: #9aa6bd;
+      --line: rgba(255,255,255,.09);
+      --cyan: #57e6ff;
+      --violet: #9b7cff;
+      --pink: #ff67c7;
+      --green: #69f0ae;
+      --shadow: 0 20px 70px rgba(0,0,0,.45);
+      --radius: 24px;
+    }
+
+    [data-theme="light"] {
+      --bg: #f5f7fc;
+      --bg-soft: #edf1f9;
+      --surface: rgba(255,255,255,.72);
+      --surface-solid: #fff;
+      --text: #101522;
+      --muted: #5e6a7e;
+      --line: rgba(15,25,45,.11);
+      --shadow: 0 20px 60px rgba(29,44,76,.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, sans-serif;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(87,230,255,.10), transparent 28%),
+        radial-gradient(circle at 85% 25%, rgba(155,124,255,.12), transparent 30%),
+        radial-gradient(circle at 50% 90%, rgba(255,103,199,.07), transparent 32%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background .4s ease, color .4s ease;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .32;
+      background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+      background-size: 55px 55px;
+      mask-image: linear-gradient(to bottom, black, transparent 82%);
+      z-index: -1;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(1180px, calc(100% - 40px)); margin: auto; }
+
+    /* NAV */
+    .nav-wrap {
+      position: fixed;
+      top: 16px;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 0 20px;
+    }
+    nav {
+      width: min(1180px, 100%);
+      margin: auto;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px 0 20px;
+      background: rgba(7,10,18,.66);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 12px 50px rgba(0,0,0,.18);
+    }
+    [data-theme="light"] nav { background: rgba(255,255,255,.72); }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      letter-spacing: -.4px;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 11px;
+      color: #061018;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      box-shadow: 0 0 24px rgba(87,230,255,.25);
+      font-weight: 800;
+    }
+
+    .links { display: flex; gap: 4px; align-items: center; }
+    .links a, .theme-btn {
+      border: 1px solid transparent;
+      padding: 10px 13px;
+      border-radius: 12px;
+      color: var(--muted);
+      transition: .25s ease;
+      background: transparent;
+      cursor: pointer;
+    }
+    .links a:hover, .theme-btn:hover {
+      color: var(--text);
+      border-color: rgba(87,230,255,.25);
+      background: rgba(87,230,255,.06);
+      box-shadow: 0 0 20px rgba(87,230,255,.10), inset 0 0 18px rgba(87,230,255,.03);
+    }
+    .theme-btn { font-size: 18px; width: 44px; height: 44px; padding: 0; }
+    .menu-btn { display: none; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+      padding: 150px 0 80px;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 13px;
+      border: 1px solid rgba(105,240,174,.22);
+      border-radius: 999px;
+      background: rgba(105,240,174,.05);
+      color: var(--green);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: .4px;
+      margin-bottom: 24px;
+      animation: fadeUp .8s ease both;
+    }
+    .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 14px var(--green);
+      animation: pulse 1.7s infinite;
+    }
+    h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(48px, 7vw, 84px);
+      line-height: .96;
+      letter-spacing: -4px;
+      max-width: 800px;
+      animation: fadeUp .9s .08s ease both;
+    }
+    .gradient {
+      background: linear-gradient(100deg, var(--cyan), var(--violet) 50%, var(--pink));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      background-size: 180% auto;
+      animation: gradientFlow 5s ease infinite;
+    }
+    .subtitle {
+      margin-top: 24px;
+      font-size: clamp(18px, 2vw, 22px);
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 680px;
+      animation: fadeUp .9s .16s ease both;
+    }
+    .typed { color: var(--text); font-weight: 700; }
+    .cursor { color: var(--cyan); animation: blink .8s infinite; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 34px;
+      animation: fadeUp .9s .24s ease both;
+    }
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 0 20px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-weight: 700;
+      overflow: hidden;
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .btn::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.3), transparent 65%);
+      transform: translateX(-120%);
+      transition: transform .6s ease;
+    }
+    .btn:hover::before { transform: translateX(120%); }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary {
+      background: linear-gradient(110deg, rgba(87,230,255,.18), rgba(155,124,255,.18));
+      border-color: rgba(87,230,255,.42);
+      box-shadow: 0 0 28px rgba(87,230,255,.13), inset 0 0 25px rgba(155,124,255,.06);
+    }
+    .btn-primary:hover {
+      box-shadow: 0 0 38px rgba(87,230,255,.28), 0 0 70px rgba(155,124,255,.12);
+    }
+    .btn-ghost { background: rgba(255,255,255,.025); }
+    .btn-ghost:hover {
+      border-color: rgba(255,103,199,.35);
+      box-shadow: 0 0 28px rgba(255,103,199,.12);
+    }
+
+    /* ORBIT VISUAL */
+    .visual {
+      position: relative;
+      min-height: 470px;
+      display: grid;
+      place-items: center;
+      animation: fadeIn 1.2s .25s ease both;
+    }
+    .orb {
+      width: min(340px, 75vw);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 35% 28%, rgba(255,255,255,.9) 0 2%, transparent 3%),
+        radial-gradient(circle at 68% 35%, rgba(87,230,255,.9) 0 1.2%, transparent 2%),
+        radial-gradient(circle at 50% 50%, rgba(87,230,255,.15), transparent 55%),
+        linear-gradient(145deg, #10182b, #070a13);
+      border: 1px solid rgba(87,230,255,.25);
+      box-shadow:
+        0 0 35px rgba(87,230,255,.16),
+        0 0 100px rgba(155,124,255,.10),
+        inset 0 0 70px rgba(87,230,255,.07);
+      position: relative;
+      animation: float 6s ease-in-out infinite;
+    }
+    .orb::before, .orb::after {
+      content: "";
+      position: absolute;
+      inset: -28px;
+      border: 1px solid rgba(87,230,255,.15);
+      border-radius: 50%;
+      transform: rotate(22deg) scaleY(.32);
+    }
+    .orb::after {
+      inset: -55px;
+      border-color: rgba(255,103,199,.12);
+      transform: rotate(-35deg) scaleY(.22);
+    }
+    .orb-core {
+      position: absolute;
+      inset: 26%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #fff, var(--cyan) 13%, var(--violet) 40%, transparent 70%);
+      filter: blur(1px);
+      box-shadow: 0 0 60px rgba(87,230,255,.5), 0 0 110px rgba(155,124,255,.3);
+      animation: corePulse 3s ease-in-out infinite;
+    }
+    .code-chip {
+      position: absolute;
+      padding: 12px 15px;
+      border: 1px solid rgba(87,230,255,.22);
+      border-radius: 13px;
+      background: rgba(8,12,22,.74);
+      backdrop-filter: blur(14px);
+      color: var(--muted);
+      font: 600 12px "Space Grotesk", sans-serif;
+      box-shadow: 0 15px 35px rgba(0,0,0,.3), 0 0 24px rgba(87,230,255,.07);
+    }
+    .chip-1 { top: 6%; right: 5%; animation: drift 4.2s ease-in-out infinite; }
+    .chip-2 { bottom: 13%; left: 2%; animation: drift 4.7s .7s ease-in-out infinite; }
+    .chip-3 { bottom: 3%; right: 17%; animation: drift 4s 1.2s ease-in-out infinite; }
+
+    /* SECTIONS */
+    section { padding: 100px 0; }
+    .section-head { margin-bottom: 34px; }
+    .kicker {
+      color: var(--cyan);
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(32px, 5vw, 48px);
+      letter-spacing: -2px;
+    }
+    .section-head p { color: var(--muted); margin-top: 10px; line-height: 1.7; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 140px; height: 140px;
+      top: -90px; right: -70px;
+      border-radius: 50%;
+      background: rgba(87,230,255,.12);
+      filter: blur(30px);
+      transition: .35s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(87,230,255,.28);
+      box-shadow: 0 24px 70px rgba(0,0,0,.28), 0 0 35px rgba(87,230,255,.08);
+    }
+    .card:hover::after { transform: scale(1.7); }
+    .icon {
+      width: 46px; height: 46px;
+      display: grid; place-items: center;
+      border-radius: 14px;
+      background: rgba(87,230,255,.08);
+      border: 1px solid rgba(87,230,255,.17);
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 10px; }
+    .card p { color: var(--muted); line-height: 1.7; font-size: 16px; }
+
+    .book-card {
+      display: grid;
+      grid-template-columns: .55fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .book-cover {
+      aspect-ratio: 3/4;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 25px;
+      background: linear-gradient(145deg, #0b1322, #18204a 55%, #25134b);
+      border: 1px solid rgba(155,124,255,.28);
+      box-shadow: 0 0 45px rgba(155,124,255,.13);
+      position: relative;
+      overflow: hidden;
+    }
+    .book-cover::before {
+      content: "";
+      position: absolute;
+      width: 170%; height: 30%;
+      background: rgba(87,230,255,.12);
+      transform: rotate(-28deg);
+      filter: blur(18px);
+    }
+    .book-cover strong { position: relative; font: 800 25px "Space Grotesk"; }
+    .book-cover span { position: relative; color: var(--cyan); margin-top: 8px; font-size: 12px; }
+
+    /* FOOTER */
+    footer {
+      padding: 35px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+    .footer-links { display: flex; gap: 17px; }
+    .footer-links a:hover { color: var(--cyan); }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .75s ease, transform .75s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* MOBILE */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .visual { min-height: 390px; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .book-card { grid-template-columns: 1fr; }
+      .book-cover { max-width: 240px; width: 100%; margin: auto; }
+    }
+
+    @media (max-width: 720px) {
+      .container { width: min(100% - 28px, 1180px); }
+      .nav-wrap { top: 10px; padding: 0 10px; }
+      nav { height: 62px; padding-left: 14px; }
+      .menu-btn { display: grid; place-items: center; width: 43px; height: 43px; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--text); cursor: pointer; }
+      .links {
+        position: absolute;
+        top: 72px; left: 10px; right: 10px;
+        display: none; flex-direction: column; align-items: stretch;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: rgba(7,10,18,.9);
+        backdrop-filter: blur(20px);
+      }
+      [data-theme="light"] .links { background: rgba(255,255,255,.94); }
+      .links.open { display: flex; }
+      .links a, .theme-btn { width: 100%; text-align: center; }
+      h1 { letter-spacing: -2.5px; }
+      .hero { padding-top: 130px; }
+      .visual { min-height: 330px; }
+      .orb { width: 245px; }
+      .code-chip { font-size: 10px; padding: 9px 11px; }
+      .chip-1 { right: 0; }
+      .chip-2 { left: 0; }
+      section { padding: 75px 0; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    @keyframes fadeUp { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:none; } }
+    @keyframes fadeIn { from { opacity:0; transform:scale(.96); } to { opacity:1; transform:scale(1); } }
+    @keyframes float { 0%,100% { transform:translateY(0) rotate(0); } 50% { transform:translateY(-14px) rotate(2deg); } }
+    @keyframes drift { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-9px); } }
+    @keyframes pulse { 50% { box-shadow:0 0 4px var(--green); opacity:.55; } }
+    @keyframes blink { 50% { opacity:0; } }
+    @keyframes corePulse { 50% { transform:scale(1.12); opacity:.8; } }
+    @keyframes gradientFlow { 0%,100% { background-position:0% 50%; } 50% { background-position:100% 50%; } }
+  </style>
+</head>
+
+<body>
+  <!-- Animated Coding Background -->
+  <div class="code-background" aria-hidden="true">
+    <span>&lt;html&gt;</span>
+    <span>def create():</span>
+    <span>import python</span>
+    <span>const future = "build";</span>
+    <span>while(learning)</span>
+    <span>print("Hello World")</span>
+    <span>&lt;/&gt;</span>
+    <span>01010101</span>
+    <span>function code()</span>
+    <span>return True</span>
+    <span>if success:</span>
+    <span>console.log()</span>
+    <span>Python 3.13</span>
+    <span>git commit</span>
+    <span>AI.initialize()</span>
+    <span>class Developer:</span>
+  </div>
+  <div class="nav-wrap">
+    <nav>
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Yashowardhan Kumar</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+      <div class="links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="books.html">Books</a>
+        <a href="idea.html">Ideas</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle dark and light mode">☾</button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Available for building the next idea</div>
+
+          <h1>
+            Hi, I'm <span class="gradient">Yashowardhan.</span><br>
+            I build things with code.
+          </h1>
+
+          <p class="subtitle">
+            A student, coder and aspiring author exploring
+            <span class="typed" id="typed"></span><span class="cursor">|</span>.
+            Currently turning ideas into projects and books.
+          </p>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="projects.html">Explore Projects ↗</a>
+            <a class="btn btn-ghost" href="about.html">Discover My Journey →</a>
+          </div>
+        </div>
+
+        <div class="visual" aria-hidden="true">
+          <div class="orb"><div class="orb-core"></div></div>
+          <div class="code-chip chip-1">&lt;build /&gt; creativity</div>
+          <div class="code-chip chip-2">Python • HTML • CSS • JS</div>
+          <div class="code-chip chip-3">learning → creating → improving</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">What I do</div>
+          <h2>Ideas become real projects.</h2>
+          <p>A quick look at what this portfolio is about.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="icon">⌘</div>
+            <h3>Build with Code</h3>
+            <p>Experimenting with programming, web development and creative technical projects.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon">✦</div>
+            <h3>Keep Learning</h3>
+            <p>Growing my skills through practical projects and continuously exploring new technologies.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon">▣</div>
+            <h3>Write & Share</h3>
+            <p>Working on my own programming books and building a place to publish my work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Featured</div>
+          <h2>Currently building.</h2>
+          <p>My work will keep evolving as I learn and create.</p>
+        </div>
+
+        <div class="card book-card reveal">
+          <div class="book-cover">
+            <div>
+              <strong>PYTHONICA</strong>
+              <span>MASTERING PYTHON</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="kicker">Book project · In progress</div>
+            <h2 style="font-family:'Space Grotesk'; font-size:clamp(28px,4vw,42px); margin-bottom:14px;">
+              My Python book
+            </h2>
+            <p style="color:var(--muted); line-height:1.8; margin-bottom:22px;">
+              A personal programming book created to organize what I've learned
+              and turn my coding journey into something I can share.
+            </p>
+            <a class="btn btn-primary" href="books.html">View Books →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Yashowardhan Kumar. Built with code.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="books.html">Books</a>
+        <a href="idea.html">Ideas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      menuBtn.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // Dark/light mode
+    const themeBtn = document.getElementById("themeBtn");
+    const savedTheme = localStorage.getItem("portfolio-theme");
+
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+
+    function updateThemeIcon() {
+      themeBtn.textContent =
+        document.documentElement.dataset.theme === "light" ? "☀" : "☾";
+    }
+    updateThemeIcon();
+
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+      if (next === "dark") delete document.documentElement.dataset.theme;
+      else document.documentElement.dataset.theme = "light";
+      localStorage.setItem("portfolio-theme", next);
+      updateThemeIcon();
+    });
+
+    // Typing effect
+    const words = ["Python", "web development", "JavaScript", "creative projects"];
+    const typed = document.getElementById("typed");
+    let wordIndex = 0, charIndex = 0, deleting = false;
+
+    function typeLoop() {
+      const word = words[wordIndex];
+      typed.textContent = deleting ? word.slice(0, --charIndex) : word.slice(0, ++charIndex);
+
+      let speed = deleting ? 45 : 85;
+
+      if (!deleting && charIndex === word.length) {
+        deleting = true;
+        speed = 1500;
+      } else if (deleting && charIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        speed = 350;
+      }
+
+      setTimeout(typeLoop, speed);
+    }
+    typeLoop();
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .12 });
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Books by Yashowardhan Kumar — programming books currently being written and prepared for publication.">
+  <title>Books | Yashowardhan Kumar</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    /* =========================================
+   ANIMATED CODING BACKGROUND
+   ========================================= */
+
+.code-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.28;
+}
+
+.code-background span {
+    position: absolute;
+    display: block;
+
+    color: #57e6ff;
+
+    font-family:
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 8px rgba(87, 230, 255, 0.55),
+        0 0 20px rgba(87, 230, 255, 0.20);
+
+    opacity: 0;
+
+    animation:
+        codeFloat linear infinite;
+}
+
+
+/* Different positions */
+
+.code-background span:nth-child(1) {
+    left: 5%;
+    animation-duration: 18s;
+    animation-delay: 0s;
+}
+
+.code-background span:nth-child(2) {
+    left: 18%;
+    animation-duration: 23s;
+    animation-delay: 4s;
+}
+
+.code-background span:nth-child(3) {
+    left: 32%;
+    animation-duration: 20s;
+    animation-delay: 8s;
+}
+
+.code-background span:nth-child(4) {
+    left: 48%;
+    animation-duration: 25s;
+    animation-delay: 2s;
+}
+
+.code-background span:nth-child(5) {
+    left: 63%;
+    animation-duration: 19s;
+    animation-delay: 6s;
+}
+
+.code-background span:nth-child(6) {
+    left: 78%;
+    animation-duration: 22s;
+    animation-delay: 10s;
+}
+
+.code-background span:nth-child(7) {
+    left: 90%;
+    animation-duration: 17s;
+    animation-delay: 3s;
+}
+
+.code-background span:nth-child(8) {
+    left: 12%;
+    animation-duration: 26s;
+    animation-delay: 12s;
+}
+
+.code-background span:nth-child(9) {
+    left: 42%;
+    animation-duration: 21s;
+    animation-delay: 5s;
+}
+
+.code-background span:nth-child(10) {
+    left: 72%;
+    animation-duration: 24s;
+    animation-delay: 9s;
+}
+
+.code-background span:nth-child(11) {
+    left: 25%;
+    animation-duration: 19s;
+    animation-delay: 14s;
+}
+
+.code-background span:nth-child(12) {
+    left: 55%;
+    animation-duration: 23s;
+    animation-delay: 7s;
+}
+
+.code-background span:nth-child(13) {
+    left: 84%;
+    animation-duration: 27s;
+    animation-delay: 1s;
+}
+
+.code-background span:nth-child(14) {
+    left: 37%;
+    animation-duration: 20s;
+    animation-delay: 11s;
+}
+
+.code-background span:nth-child(15) {
+    left: 67%;
+    animation-duration: 22s;
+    animation-delay: 15s;
+}
+
+.code-background span:nth-child(16) {
+    left: 3%;
+    animation-duration: 25s;
+    animation-delay: 17s;
+}
+
+
+/* Floating + fading animation */
+
+@keyframes codeFloat {
+
+    0% {
+        transform:
+            translateY(110vh)
+            translateX(0)
+            rotate(-2deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    45% {
+        transform:
+            translateY(50vh)
+            translateX(35px)
+            rotate(1deg);
+
+        opacity: 0.5;
+    }
+
+    75% {
+        opacity: 0.25;
+    }
+
+    100% {
+        transform:
+            translateY(-15vh)
+            translateX(-25px)
+            rotate(-1deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .code-background {
+        opacity: 0.20;
+    }
+
+    .code-background span {
+        font-size: 11px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .code-background span {
+        animation: none;
+        opacity: 0.12;
+    }
+}
+
+    :root {
+      --bg:#05070d;
+      --surface:rgba(13,18,31,.72);
+      --surface2:rgba(255,255,255,.035);
+      --text:#f5f7ff;
+      --muted:#9ca8bd;
+      --line:rgba(255,255,255,.09);
+      --cyan:#57e6ff;
+      --violet:#9b7cff;
+      --pink:#ff67c7;
+      --green:#69f0ae;
+      --orange:#ffb86b;
+      --shadow:0 25px 80px rgba(0,0,0,.38);
+    }
+
+    [data-theme="light"] {
+      --bg:#f5f7fc;
+      --surface:rgba(255,255,255,.78);
+      --surface2:rgba(10,20,40,.035);
+      --text:#101522;
+      --muted:#5e6a7e;
+      --line:rgba(15,25,45,.11);
+      --shadow:0 25px 70px rgba(30,45,80,.14);
+    }
+
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body {
+      min-height:100vh;
+      overflow-x:hidden;
+      color:var(--text);
+      font-family:Inter,sans-serif;
+      background:
+        radial-gradient(circle at 12% 15%,rgba(87,230,255,.11),transparent 27%),
+        radial-gradient(circle at 88% 20%,rgba(155,124,255,.12),transparent 30%),
+        radial-gradient(circle at 55% 88%,rgba(255,103,199,.08),transparent 28%),
+        var(--bg);
+      transition:background .4s,color .4s;
+    }
+
+    body::before {
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:-2;
+      opacity:.25;
+      background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+      background-size:60px 60px;
+      mask-image:radial-gradient(circle at center,black,transparent 85%);
+    }
+
+    body::after {
+      content:"";
+      position:fixed;
+      width:420px;
+      height:420px;
+      right:-180px;
+      top:22%;
+      border:1px solid rgba(87,230,255,.14);
+      border-radius:50%;
+      box-shadow:0 0 90px rgba(87,230,255,.08),inset 0 0 70px rgba(155,124,255,.06);
+      pointer-events:none;
+      z-index:-1;
+      animation:floatOrb 12s ease-in-out infinite;
+    }
+
+    a { color:inherit; text-decoration:none; }
+    button { font:inherit; }
+
+    .container {
+      width:min(1180px,calc(100% - 40px));
+      margin:auto;
+    }
+
+    /* NAV */
+    .nav-wrap {
+      position:fixed;
+      top:16px;
+      left:0;
+      width:100%;
+      padding:0 20px;
+      z-index:1000;
+    }
+
+    nav {
+      width:min(1180px,100%);
+      height:68px;
+      margin:auto;
+      padding:0 12px 0 20px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      border:1px solid var(--line);
+      border-radius:20px;
+      background:rgba(7,10,18,.68);
+      backdrop-filter:blur(20px);
+      box-shadow:0 12px 50px rgba(0,0,0,.18);
+    }
+
+    [data-theme="light"] nav { background:rgba(255,255,255,.74); }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:11px;
+      font-family:"Space Grotesk",sans-serif;
+      font-weight:700;
+    }
+
+    .brand-mark {
+      width:36px;
+      height:36px;
+      display:grid;
+      place-items:center;
+      border-radius:11px;
+      color:#061018;
+      background:linear-gradient(135deg,var(--cyan),var(--violet));
+      box-shadow:0 0 25px rgba(87,230,255,.25);
+      font-weight:800;
+    }
+
+    .links {
+      display:flex;
+      align-items:center;
+      gap:4px;
+    }
+
+    .links a,.theme-btn {
+      padding:10px 13px;
+      border:1px solid transparent;
+      border-radius:12px;
+      color:var(--muted);
+      background:transparent;
+      transition:.25s ease;
+      cursor:pointer;
+    }
+
+    .links a:hover,.links a.active,.theme-btn:hover {
+      color:var(--text);
+      border-color:rgba(87,230,255,.25);
+      background:rgba(87,230,255,.06);
+      box-shadow:0 0 20px rgba(87,230,255,.1);
+    }
+
+    .theme-btn {
+      width:44px;
+      height:44px;
+      padding:0;
+      font-size:18px;
+    }
+
+    .menu-btn { display:none; }
+
+    /* HERO */
+    .hero {
+      min-height:76vh;
+      display:grid;
+      align-items:center;
+      padding:155px 0 80px;
+    }
+
+    .hero-content {
+      max-width:850px;
+    }
+
+    .kicker {
+      color:var(--cyan);
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      margin-bottom:14px;
+    }
+
+    h1 {
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(50px,8vw,88px);
+      line-height:.98;
+      letter-spacing:-4px;
+    }
+
+    .gradient {
+      background:linear-gradient(100deg,var(--cyan),var(--violet) 52%,var(--pink));
+      background-size:180% auto;
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      animation:gradientFlow 5s ease infinite;
+    }
+
+    .hero p {
+      margin-top:24px;
+      max-width:760px;
+      color:var(--muted);
+      font-size:clamp(17px,2vw,20px);
+      line-height:1.8;
+    }
+
+    .hero-stats {
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:30px;
+    }
+
+    .stat {
+      padding:13px 17px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:var(--surface2);
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .stat strong {
+      color:var(--text);
+      margin-right:5px;
+    }
+
+    /* BOOK SECTION */
+    section { padding:90px 0; }
+
+    .section-head {
+      margin-bottom:36px;
+    }
+
+    .section-head h2 {
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(34px,5vw,50px);
+      letter-spacing:-2px;
+    }
+
+    .section-head p {
+      margin-top:10px;
+      color:var(--muted);
+      font-size:17px;
+      line-height:1.7;
+      max-width:700px;
+    }
+
+    .books-grid {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:22px;
+    }
+
+    .book {
+      position:relative;
+      overflow:hidden;
+      min-height:500px;
+      padding:28px;
+      border:1px solid var(--line);
+      border-radius:28px;
+      background:var(--surface);
+      backdrop-filter:blur(20px);
+      box-shadow:var(--shadow);
+      transition:.35s ease;
+    }
+
+    .book:hover {
+      transform:translateY(-9px);
+      border-color:rgba(87,230,255,.3);
+      box-shadow:0 30px 90px rgba(0,0,0,.3),0 0 40px rgba(87,230,255,.08);
+    }
+
+    .book::before {
+      content:"";
+      position:absolute;
+      width:250px;
+      height:250px;
+      right:-120px;
+      top:-130px;
+      border-radius:50%;
+      background:rgba(87,230,255,.13);
+      filter:blur(35px);
+    }
+
+    .book:nth-child(2)::before {
+      background:rgba(155,124,255,.14);
+    }
+
+    .book-top {
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:20px;
+      position:relative;
+      z-index:1;
+    }
+
+    .book-number {
+      width:48px;
+      height:48px;
+      display:grid;
+      place-items:center;
+      border-radius:15px;
+      background:linear-gradient(135deg,rgba(87,230,255,.18),rgba(155,124,255,.18));
+      border:1px solid rgba(87,230,255,.2);
+      font-family:"Space Grotesk";
+      font-weight:800;
+    }
+
+    .status {
+      padding:8px 11px;
+      border-radius:99px;
+      border:1px solid rgba(255,184,107,.28);
+      background:rgba(255,184,107,.07);
+      color:var(--orange);
+      font-size:11px;
+      font-weight:800;
+      letter-spacing:.7px;
+      text-transform:uppercase;
+    }
+
+    .book-cover {
+      width:min(210px,65%);
+      aspect-ratio:3/4;
+      margin:35px auto 28px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      padding:24px;
+      border-radius:8px;
+      color:#fff;
+      background:
+        radial-gradient(circle at 80% 20%,rgba(87,230,255,.35),transparent 30%),
+        linear-gradient(145deg,#081522,#17244a 52%,#29134b);
+      box-shadow:
+        15px 18px 35px rgba(0,0,0,.35),
+        0 0 40px rgba(87,230,255,.12);
+      transform:perspective(800px) rotateY(-5deg);
+      transition:.45s ease;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .book:hover .book-cover {
+      transform:perspective(800px) rotateY(0deg) translateY(-5px);
+      box-shadow:15px 18px 45px rgba(0,0,0,.4),0 0 55px rgba(87,230,255,.2);
+    }
+
+    .book:nth-child(2) .book-cover {
+      background:
+        radial-gradient(circle at 20% 15%,rgba(255,103,199,.28),transparent 28%),
+        linear-gradient(145deg,#151026,#30205a 55%,#142d4a);
+    }
+
+    .cover-small {
+      font-size:9px;
+      letter-spacing:2px;
+      opacity:.7;
+      text-transform:uppercase;
+    }
+
+    .cover-title {
+      font:800 clamp(23px,3vw,34px)/.95 "Space Grotesk";
+      letter-spacing:-1.5px;
+    }
+
+    .cover-author {
+      font-size:11px;
+      opacity:.8;
+    }
+
+    .book h3 {
+      font:700 28px "Space Grotesk";
+      margin-bottom:10px;
+    }
+
+    .book-description {
+      color:var(--muted);
+      font-size:16px;
+      line-height:1.75;
+      position:relative;
+      z-index:1;
+    }
+
+    .book-meta {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin-top:20px;
+    }
+
+    .tag {
+      padding:7px 10px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      color:var(--muted);
+      font-size:12px;
+      background:rgba(255,255,255,.025);
+    }
+
+    .book-button {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:100%;
+      min-height:49px;
+      margin-top:23px;
+      border:1px solid rgba(87,230,255,.28);
+      border-radius:13px;
+      color:var(--text);
+      background:linear-gradient(110deg,rgba(87,230,255,.10),rgba(155,124,255,.10));
+      font-weight:700;
+      transition:.25s ease;
+      cursor:pointer;
+    }
+
+    .book-button:hover {
+      transform:translateY(-3px);
+      border-color:rgba(87,230,255,.55);
+      box-shadow:0 0 30px rgba(87,230,255,.16);
+    }
+
+    /* WRITING PROCESS */
+    .process {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .process-card {
+      padding:25px;
+      border:1px solid var(--line);
+      border-radius:22px;
+      background:var(--surface);
+      transition:.3s ease;
+    }
+
+    .process-card:hover {
+      transform:translateY(-6px);
+      border-color:rgba(155,124,255,.32);
+    }
+
+    .process-icon {
+      width:45px;
+      height:45px;
+      display:grid;
+      place-items:center;
+      border-radius:13px;
+      background:rgba(87,230,255,.08);
+      border:1px solid rgba(87,230,255,.14);
+      font-size:20px;
+      margin-bottom:18px;
+    }
+
+    .process-card h3 {
+      font-family:"Space Grotesk";
+      font-size:20px;
+      margin-bottom:8px;
+    }
+
+    .process-card p {
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.7;
+    }
+
+    /* FUTURE */
+    .future {
+      text-align:center;
+      padding:55px clamp(25px,6vw,70px);
+      border:1px solid rgba(87,230,255,.2);
+      border-radius:28px;
+      background:
+        radial-gradient(circle at 50% 0%,rgba(87,230,255,.12),transparent 45%),
+        var(--surface);
+      box-shadow:var(--shadow);
+    }
+
+    .future h2 {
+      font:700 clamp(30px,5vw,46px) "Space Grotesk";
+    }
+
+    .future p {
+      max-width:720px;
+      margin:13px auto 0;
+      color:var(--muted);
+      font-size:17px;
+      line-height:1.8;
+    }
+
+    /* FOOTER */
+    footer {
+      padding:35px 0;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+
+    .footer-inner {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .footer-links {
+      display:flex;
+      flex-wrap:wrap;
+      gap:17px;
+    }
+
+    .footer-links a:hover { color:var(--cyan); }
+
+    /* ANIMATION */
+    .reveal {
+      opacity:0;
+      transform:translateY(28px);
+      transition:opacity .75s ease,transform .75s ease;
+    }
+
+    .reveal.visible {
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    @keyframes gradientFlow {
+      0%,100% { background-position:0% 50%; }
+      50% { background-position:100% 50%; }
+    }
+
+    @keyframes floatOrb {
+      0%,100% { transform:translate3d(0,0,0) rotate(0); }
+      50% { transform:translate3d(-35px,25px,0) rotate(180deg); }
+    }
+
+    /* RESPONSIVE REARRANGEMENT */
+    @media (max-width:1000px) {
+      .container { width:min(100% - 34px,900px); }
+      .books-grid { grid-template-columns:1fr; }
+      .book { min-height:auto; }
+      .process { grid-template-columns:1fr 1fr; }
+    }
+
+    @media (max-width:720px) {
+      .container { width:min(100% - 28px,620px); }
+
+      .nav-wrap { top:9px; padding:0 10px; }
+
+      nav {
+        height:62px;
+        padding:0 10px 0 14px;
+      }
+
+      .brand span:last-child { font-size:14px; }
+
+      .menu-btn {
+        display:grid;
+        place-items:center;
+        width:43px;
+        height:43px;
+        border:1px solid var(--line);
+        border-radius:12px;
+        background:transparent;
+        color:var(--text);
+        cursor:pointer;
+      }
+
+      .links {
+        position:absolute;
+        top:72px;
+        left:10px;
+        right:10px;
+        display:none;
+        flex-direction:column;
+        align-items:stretch;
+        padding:10px;
+        border:1px solid var(--line);
+        border-radius:18px;
+        background:rgba(7,10,18,.95);
+        backdrop-filter:blur(20px);
+      }
+
+      [data-theme="light"] .links { background:rgba(255,255,255,.96); }
+      .links.open { display:flex; }
+      .links a,.theme-btn { width:100%; text-align:center; }
+
+      .hero {
+        min-height:auto;
+        padding:125px 0 60px;
+      }
+
+      h1 {
+        font-size:clamp(42px,11vw,62px);
+        letter-spacing:-2.8px;
+      }
+
+      .hero p { font-size:17px; }
+      section { padding:70px 0; }
+
+      .hero-stats {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+      }
+
+      .stat { font-size:13px; }
+
+      .book {
+        padding:21px;
+        border-radius:23px;
+      }
+
+      .book-cover {
+        width:min(195px,58vw);
+      }
+
+      .process {
+        grid-template-columns:1fr;
+      }
+
+      .footer-inner {
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .footer-links { justify-content:center; }
+    }
+
+    @media (max-width:430px) {
+      .container { width:calc(100% - 22px); }
+
+      .brand-mark { width:33px; height:33px; }
+      .brand span:last-child { font-size:13px; }
+
+      .hero { padding-top:115px; }
+
+      h1 {
+        font-size:clamp(38px,12.5vw,51px);
+        letter-spacing:-2px;
+      }
+
+      .hero-stats { grid-template-columns:1fr; }
+      .book-cover { width:min(180px,60vw); }
+      .book h3 { font-size:25px; }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+        scroll-behavior:auto !important;
+        transition-duration:.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Animated Coding Background -->
+  <div class="code-background" aria-hidden="true">
+    <span>&lt;html&gt;</span>
+    <span>def create():</span>
+    <span>import python</span>
+    <span>const future = "build";</span>
+    <span>while(learning)</span>
+    <span>print("Hello World")</span>
+    <span>&lt;/&gt;</span>
+    <span>01010101</span>
+    <span>function code()</span>
+    <span>return True</span>
+    <span>if success:</span>
+    <span>console.log()</span>
+    <span>Python 3.13</span>
+    <span>git commit</span>
+    <span>AI.initialize()</span>
+    <span>class Developer:</span>
+  </div>
+  <div class="nav-wrap">
+    <nav>
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Yashowardhan Kumar</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+      <div class="links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="books.html" class="active">Books</a>
+        <a href="idea.html">Ideas</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle dark and light mode">☾</button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="kicker">My publishing journey</div>
+          <h1>Ideas become <span class="gradient">books.</span></h1>
+
+          <p>
+            I'm not only learning to code — I'm working toward documenting what I learn
+            and turning it into books of my own. This page will become the home of my
+            programming books as they move from ideas and drafts toward publication.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat"><strong>02</strong> Books in progress</div>
+            <div class="stat"><strong>01</strong> Python project</div>
+            <div class="stat"><strong>01</strong> HTML/Web book</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKS -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Current projects</div>
+          <h2>Books I'm building.</h2>
+          <p>
+            These are personal book projects. As each one gets completed,
+            this page can be updated with the final cover, description, edition,
+            preview and publication details.
+          </p>
+        </div>
+
+        <div class="books-grid">
+
+          <!-- PYTHON BOOK -->
+          <article class="book reveal">
+            <div class="book-top">
+              <div class="book-number">01</div>
+              <span class="status">In progress</span>
+            </div>
+
+            <div class="book-cover" style="padding:0;background:none;">
+              <img src="assets/images/pythonica.png" alt="Pythonica — Mastering Python book cover" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:8px;">
+            </div>
+
+            <h3>Pythonica — Mastering Python</h3>
+            <p class="book-description">
+              My Python book is being written as a structured journey through Python,
+              from fundamentals to more advanced programming concepts. The goal is to
+              make programming understandable while also showing how the concepts are
+              used to build real projects.
+            </p>
+
+            <div class="book-meta">
+              <span class="tag">Python</span>
+              <span class="tag">Programming</span>
+              <span class="tag">Projects</span>
+              <span class="tag">Beginner → Advanced</span>
+            </div>
+
+            <a class="book-button" href="#coming-soon">Publication details coming soon →</a>
+          </article>
+
+          <!-- HTML BOOK -->
+          <article class="book reveal">
+            <div class="book-top">
+              <div class="book-number">02</div>
+              <span class="status">In progress</span>
+            </div>
+
+            <div class="book-cover" style="padding:0;background:none;">
+              <img src="assets/images/html.png" alt="HTML book cover" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:8px;">
+            </div>
+
+            <h3>HTML — Building the Web</h3>
+            <p class="book-description">
+              My HTML book is being prepared to explain the foundations of web pages,
+              structure, semantic HTML and the ideas needed to move toward modern web
+              development. It will grow alongside my practical experience building websites.
+            </p>
+
+            <div class="book-meta">
+              <span class="tag">HTML</span>
+              <span class="tag">Web Development</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Projects</span>
+            </div>
+
+            <a class="book-button" href="#coming-soon">Publication details coming soon →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WRITING PROCESS -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Behind the pages</div>
+          <h2>How I want to build them.</h2>
+          <p>
+            Writing a technical book isn't just about putting code on pages.
+            It is about understanding the subject well enough to explain it clearly.
+          </p>
+        </div>
+
+        <div class="process">
+          <div class="process-card reveal">
+            <div class="process-icon">01</div>
+            <h3>Learn</h3>
+            <p>
+              Study a concept, experiment with it and understand why it works —
+              not just memorize the syntax.
+            </p>
+          </div>
+
+          <div class="process-card reveal">
+            <div class="process-icon">02</div>
+            <h3>Build</h3>
+            <p>
+              Turn concepts into examples and projects so the knowledge becomes practical.
+            </p>
+          </div>
+
+          <div class="process-card reveal">
+            <div class="process-icon">03</div>
+            <h3>Explain</h3>
+            <p>
+              Organize what I learned into clear chapters, examples and explanations
+              that another learner can follow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURE -->
+    <section id="coming-soon">
+      <div class="container">
+        <div class="future reveal">
+          <div class="kicker">The next chapter</div>
+          <h2>From <span class="gradient">draft → finished book.</span></h2>
+          <p>
+            When my books are completed, this section can be upgraded with the official
+            cover, book preview, table of contents, edition information, publication
+            date and the final place where readers can find them.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Yashowardhan Kumar. Built with code.</span>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="books.html">Books</a>
+        <a href="idea.html">Ideas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      menuBtn.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // Dark / light mode shared across the website
+    const themeBtn = document.getElementById("themeBtn");
+    const savedTheme = localStorage.getItem("portfolio-theme");
+
+    if (savedTheme === "light") {
+      document.documentElement.dataset.theme = "light";
+    }
+
+    function updateThemeIcon() {
+      themeBtn.textContent =
+        document.documentElement.dataset.theme === "light" ? "☀" : "☾";
+    }
+
+    updateThemeIcon();
+
+    themeBtn.addEventListener("click", () => {
+      const isLight = document.documentElement.dataset.theme === "light";
+
+      if (isLight) {
+        delete document.documentElement.dataset.theme;
+        localStorage.setItem("portfolio-theme", "dark");
+      } else {
+        document.documentElement.dataset.theme = "light";
+        localStorage.setItem("portfolio-theme", "light");
+      }
+
+      updateThemeIcon();
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
